@@ -29,16 +29,16 @@ const productVideo = (i: number): string =>
 
 const names = [
   "CP", "Teens And Pets", "Young teens 9-17", "Rape", "SISTER AND BRO",
-  "MOM AND SON", "BLACK CP", "TEENS JAPANESE 7-17", "FULL CO GAY", "INCEST FULL",
+  "MOM AND SON", "BLACK CP", "TEENS JAPANESE 7-17", "FULL CP GAY", "INCEST FULL",
   "SNAPGOD", "DARKZADIE", "IVANKA AND BRO", "IZZY AND BROTHER", "BLACKMAIL",
   "HIGH SCHOOL YOUNG", "ANXIOUS PANDA", "OMEGLE", "MONKEY APP", "SAVANNAH",
   "GAY PORN", "FATHER AND SON", "TEENS LATINA", "LIZZY", "GROUP VIP",
 ];
 
 const prices = [
-  35.99, 40.99, 49.99, 55.99, 45.99, 50.99, 60.50, 75.99, 49.49, 24.99,
-  50.59, 75.99, 45.99, 50.49, 34.99, 70.99, 39.99, 42.50, 44.99, 47.99,
-  49.99, 45.99, 55.99, 64.99, 79.99,
+  35.00, 45.00, 40.00, 40.99, 35.00, 35.00, 45.00, 50.00, 40.00, 45.00,
+  35.00, 35.00, 45.00, 50.00, 35.00, 30.00, 35.00, 30.00, 35.00, 45.00,
+  40.00, 40.00, 35.00, 30.00, 70.00,
 ];
 
 const descriptions = names.map((_, i) =>
